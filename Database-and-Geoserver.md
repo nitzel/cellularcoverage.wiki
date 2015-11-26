@@ -16,6 +16,7 @@ Postgres and PostGIS
   - `{uid} | {mid}`
 - mapdata (data data for geoserver)
   - `[gid] | the_geom | quality | samples`
+  - The geometry shall depict a grid over the world with squares with `width = 0.x degrees` *(To be discussed)*
 
 # Geoserver
 We have 3 different workspaces, 1 for each database, each having 1 store and 1 layer called `cellularcoverage`.
