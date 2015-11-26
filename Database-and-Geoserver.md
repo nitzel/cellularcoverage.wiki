@@ -1,6 +1,12 @@
 # Database
 Postgres and PostGIS
-## Tables
+
+## Databases for different stages
+- `cellular` for **deployment** on [map.mringelborn.com]()
+- `cellular_jan` for **development** on [jan.mringelborn.com]()
+- `cellular_marcus` for **development** on [marcus.mringelborn.com]()
+
+## Tables in each database
 `Primary key []` and `Foreign key {}`
 - users (OAuth email matched to internal id)
   - `[uid] | [email] | name`
@@ -10,10 +16,6 @@ Postgres and PostGIS
   - `{uid} | {mid}`
 - mapdata (data data for geoserver)
   - `[gid] | the_geom | quality | samples`
-## Databases for different stages
-- `cellular` for **deployment** on [map.mringelborn.com]()
-- `cellular_jan` for **development** on [jan.mringelborn.com]()
-- `cellular_marcus` for **development** on [marcus.mringelborn.com]()
 
 # Geoserver
 We have 3 different workspaces, 1 for each database, each having 1 store and 1 layer called `cellularcoverage`.
