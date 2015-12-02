@@ -9,9 +9,9 @@ Postgres and PostGIS
 ## Tables in each database
 `Primary key []` and `Foreign key {}`
 - users (OAuth email matched to internal id)
-  - `[id] | [email] | name`
+  - `[id] | [email] | name | created_at`
 - measurements
-  - `[id] | latitude | longitude | quality | created_at | updated_at`
+  - `[id] | latitude | longitude | quality | created_at`
 - measurement2user (which measurements were made by which user)
   - `{users.id} | {measurements.id}`
 - mapdata (data data for geoserver)
@@ -22,3 +22,6 @@ Postgres and PostGIS
 We have 3 different workspaces, 1 for each database, each having 1 store and 1 layer called `cellularcoverage`. Each workspace has its own style for the layer.
 
 Remember to manually synchronize the styles via the `CSS Styles` tab.
+
+---
+Follow progress of realization [here](https://github.com/nitzel/cellularcoverage/issues/9)
