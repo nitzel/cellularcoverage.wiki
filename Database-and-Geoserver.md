@@ -11,9 +11,9 @@ Postgres and PostGIS
 - users (OAuth email matched to internal id)
   - `[uid] | [email] | name`
 - measurements
-  - `[mid] | latitude | longitude | quality | created_at | updated_at`
+  - `[mmid] | latitude | longitude | quality | created_at | updated_at`
 - measurement2user (which measurements were made by which user)
-  - `{uid} | {mid}`
+  - `{uid} | {mmid}`
 - mapdata (data data for geoserver)
   - `[gid] | the_geom | quality | samples`
   - The geometry shall depict a grid over the world with squares with `width = 0.x degrees` *(To be discussed)*
