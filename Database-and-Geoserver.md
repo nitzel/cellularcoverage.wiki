@@ -9,11 +9,11 @@ Postgres and PostGIS
 ## Tables in each database
 `Primary key []` and `Foreign key {}`
 - users (OAuth email matched to internal id)
-  - `[uid] | [email] | name`
+  - `[id] | [email] | name`
 - measurements
-  - `[mmid] | latitude | longitude | quality | created_at | updated_at`
+  - `[id] | latitude | longitude | quality | created_at | updated_at`
 - measurement2user (which measurements were made by which user)
-  - `{uid} | {mmid}`
+  - `{users.id} | {measurements.id}`
 - mapdata (data data for geoserver)
   - `[gid] | the_geom | quality | samples`
   - The geometry shall depict a grid over the world with squares with `width = 0.x degrees` *(To be discussed)*
