@@ -1,14 +1,14 @@
 # Routes and API
 ## Frontend
-    GET  /           -> /map
-    GET  /map        -> Standard page with the map
-    GET  /about      -> Info about the project, githup page & links to presentations
-    GET  /test       -> The speedtest
+    GET  /            -> /map
+    GET  /map         -> Standard page with the map
+    GET  /about       -> Info about the project, githup page & links to presentations
+    GET  /test        -> The speedtest
     POST /measurement -> Speedtest submits data via this route
     
 ## Developer API
-    GET  /api/average?lon=_&lat=_                      -> Get average quality of the rectangle around lon/lat
-    GET  /api/measurments?area=_&timeStart=_&timeEnd=_ -> Get all measurments within area in [timeStart,timeEnd]
+    GET  /api/average?lon=_&lat=_                       -> Get average quality of the rectangle around lon/lat
+    GET  /api/measurments?area=_&timeStart=_&timeEnd=_  -> Get all measurments within area in [timeStart,timeEnd]
     POST /api/addmeasurement                            -> like /mesurement, but with more security checks
 
 ## Geoserver API
