@@ -13,3 +13,16 @@
 
 ## Geoserver API
 The Geoserver API is accessible via `map.mringelborn.com:8080/geoserver/` to use our map in combination with others. [Find out more.](http://docs.geoserver.org/stable/en/user/rest/api/services.html)
+
+```javascript
+"testone" : L.tileLayer.wms(
+	"http://map.mringelborn.com:8080/geoserver/wms", 
+	{
+		layers: 'test:testone', // replace with workspace:layername
+		format: 'image/png',
+		transparent: true,
+		version: '1.1.0',
+		opacity: 0.5, // change as you like
+	}
+),
+```
